@@ -15,6 +15,12 @@ machine learning basics
 
 ## 📊 Featured Projects
 
+### 🏠 [Breaking Bolig: Income and Housing in Denmark](https://github.com/Ida-bit97/breaking-bolig-income-housing-denmark)
+
+Team project (5 people, ReDI School): how incomes and the housing market in Denmark changed in 2020–2024. Weighted regression in Python, dashboards in Power BI, presented as a TV news show.
+
+`Python` `Power BI` `DAX` `Regression`
+
 ### 🇩🇰 [Parental Leave Gender Gap in Denmark](https://github.com/Ida-bit97/Parental_leave_denmark)
 End-to-end analysis using the Statistics Denmark API, SQL, and Tableau. 
 Explores how the gender gap in parental leave evolved 2015–2024.  
